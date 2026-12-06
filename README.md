@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 
-[![Capstone video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Capstone video](https://img.youtube.com/vi/cHGop0hnPS8/0.jpg)](https://www.youtube.com/watch?v=cHGop0hnPS8)
 
 Analysis of 5,000 small-business loans from a Florida community bank: why the portfolio is losing money, which industries and credit scores drive defaults, and whether interest rates cover the risk.
 
